@@ -1,0 +1,654 @@
+/* Custom overrides for Shirshak Dongare Portfolio */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Text wordmark logo matching template aesthetic */
+.portfolio-wordmark {
+  font-weight: 800;
+  font-size: 1.35rem;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.15rem;
+  text-decoration: none;
+  color: #0b0b0b;
+}
+
+.portfolio-wordmark-light {
+  color: #ffffff;
+}
+
+.portfolio-wordmark .dot {
+  color: #e0522b;
+}
+
+/* Keep hero title centered and crisp */
+.banner-three-title {
+  text-transform: lowercase;
+}
+
+/* Scale footer giant name gracefully for "Shirshak Dongare" */
+.footer-three-bottom-title {
+  font-size: clamp(2rem, 8.8vw, 11.2rem) !important;
+  line-height: 1.05 !important;
+  padding-bottom: 0.18em;
+  white-space: nowrap;
+  text-align: center;
+}
+
+/* Prevent horizontal clipping on narrow screens */
+.marquee {
+  overflow: hidden;
+  max-width: 100%;
+}
+
+@media screen and (max-width: 767px) {
+  .footer-three-bottom-title {
+    white-space: normal;
+  }
+  .service-three-single {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+
+/* Consistent crisp aspect ratio for generated project thumbnails */
+.portfolio-three-area .portfolio-thumb img {
+  aspect-ratio: 765 / 440;
+  width: 100%;
+  object-fit: cover;
+}
+
+/* Crisp pill-rounded thumbnails inside dark Skills cards matching template cards 03 & 04 */
+.service-three-thumb {
+  width: 500px;
+  max-width: 100%;
+  height: 248px;
+  border-radius: 9999px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.service-three-thumb a {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.service-three-thumb img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 9999px;
+  display: block;
+}
+
+/* Project card description text */
+.project-card-desc {
+  font-size: 0.96rem;
+  line-height: 1.55;
+  color: #4b5563;
+  margin-bottom: 1rem;
+}
+
+/* Clean pill cards for Tools, Platforms & Communities grid */
+.tool-badge-item {
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  min-height: 112px;
+  padding: 1rem;
+  text-align: center;
+  border-radius: 12px;
+  transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+}
+
+.tool-badge-item i {
+  font-size: 1.65rem;
+  color: #111827;
+  transition: color 0.25s ease;
+}
+
+.tool-badge-item .tool-name {
+  font-weight: 700;
+  font-size: 0.98rem;
+  color: #111827;
+  letter-spacing: -0.01em;
+  transition: color 0.25s ease;
+}
+
+.tool-badge-item .tool-cat {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #6b7280;
+  transition: color 0.25s ease;
+}
+
+.tool-badge-item:hover {
+  transform: translateY(-3px);
+}
+
+.tool-badge-item:hover i,
+.tool-badge-item:hover .tool-name,
+.tool-badge-item:hover .tool-cat {
+  color: #ffffff;
+}
+
+/* Experience slider card refinements */
+.exp-meta-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.06);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.exp-points-list {
+  margin: 0;
+  padding-left: 1.15rem;
+}
+
+.exp-points-list li {
+  margin-bottom: 0.6rem;
+  font-size: 1.02rem;
+  line-height: 1.55;
+  color: #1f2937;
+}
+
+/* Hide template video play circle inside experience slides */
+.testimonial-three-thumb .experience-visual {
+  width: 100%;
+  height: 100%;
+  min-height: 360px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.testimonial-three-thumb .experience-visual-contain {
+  object-fit: contain;
+  background: #ffffff;
+  padding: 2rem;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+/* Keep "2028 / B.Tech Graduate" centered neatly inside the About circle */
+.about-three-counter .grad-circle-year {
+  font-size: 1.85rem !important;
+  line-height: 1.1 !important;
+  margin-bottom: 0.25rem;
+}
+
+.about-three-counter .grad-circle-label {
+  font-size: 0.9rem !important;
+  line-height: 1.25 !important;
+  max-width: 118px;
+}
+
+/* Inline form feedback message */
+.contact-form-status {
+  margin-top: 1rem;
+  padding: 0.85rem 1rem;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  display: none;
+}
+
+.contact-form-status.is-visible {
+  display: block;
+  background: rgba(163, 230, 53, 0.16);
+  border: 1px solid rgba(163, 230, 53, 0.45);
+  color: #ecfccb;
+}
+
+/* Responsive hero tweaks */
+@media screen and (max-width: 767px) {
+  .footer-three-bottom-title {
+    white-space: normal;
+  }
+}
+
+/* ============================================================
+   Monochrome Glassmorphism Theme (Full Website)
+   ============================================================ */
+
+/* Clean neutral silver-slate backdrop (no multi-color glossy blobs) */
+body {
+  background: linear-gradient(160deg, #f1f3f6 0%, #e6eaf0 50%, #edf0f4 100%) !important;
+  background-attachment: fixed !important;
+}
+
+.banner-three-area,
+.about-three-area,
+.portfolio-three-area,
+.testimonial-three-area,
+.brand-three-area {
+  background: transparent !important;
+}
+
+/* Change hero subtitle font from hollow outline to crisp Space Grotesk */
+.banner-three-center-title {
+  font-family: "Space Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+  -webkit-text-stroke-width: 0 !important;
+  -webkit-text-stroke-color: transparent !important;
+  color: #111827 !important;
+  font-weight: 600 !important;
+  font-size: clamp(1.35rem, 2.35vw, 2.35rem) !important;
+  line-height: 1.28 !important;
+  letter-spacing: -0.025em !important;
+  text-transform: none !important;
+  max-width: 620px;
+  padding: 1rem 1.45rem;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.58);
+  backdrop-filter: blur(22px) saturate(140%);
+  -webkit-backdrop-filter: blur(22px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.88);
+  box-shadow:
+    0 12px 32px rgba(15, 23, 42, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+/* Sticky frosted glass header bar */
+.header.fixed-header {
+  background: rgba(244, 246, 249, 0.68) !important;
+  backdrop-filter: blur(22px) saturate(140%);
+  -webkit-backdrop-filter: blur(22px) saturate(140%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.07);
+}
+
+/* Header glass pills */
+.header-three-logo,
+.header-three-social ul li a,
+.header-three-menu .tw-offcanvas-open-btn {
+  background: rgba(255, 255, 255, 0.52) !important;
+  backdrop-filter: blur(20px) saturate(140%);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.82) !important;
+  box-shadow:
+    0 8px 24px rgba(15, 23, 42, 0.07),
+    inset 0 1px 0 rgba(255, 255, 255, 0.92) !important;
+}
+
+/* Full-site light frosted glass panels */
+.banner-three-left,
+.banner-three-counter-item,
+.about-three-right,
+.about-three-thumb,
+.portfolio-three-item,
+.mini-projects-strip,
+.testimonial-three-wrapper,
+.tool-badge-item {
+  background: rgba(255, 255, 255, 0.48) !important;
+  backdrop-filter: blur(22px) saturate(140%);
+  -webkit-backdrop-filter: blur(22px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.82) !important;
+  box-shadow:
+    0 14px 36px rgba(15, 23, 42, 0.07),
+    inset 0 1px 0 rgba(255, 255, 255, 0.94) !important;
+}
+
+.about-three-right,
+.about-three-thumb {
+  border-radius: 20px;
+  padding: 1.75rem;
+}
+
+.about-three-thumb {
+  padding: 0.75rem;
+}
+
+/* Dark smoked glass hero center counter card */
+.banner-three-counter-item.bg-black {
+  background: rgba(17, 20, 26, 0.78) !important;
+  backdrop-filter: blur(22px) saturate(130%);
+  -webkit-backdrop-filter: blur(22px) saturate(130%);
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  box-shadow:
+    0 16px 38px rgba(0, 0, 0, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.18) !important;
+}
+
+/* Circular CTA buttons frosted glass */
+.about-three-counter .tw-btn-circle {
+  background: rgba(255, 255, 255, 0.56) !important;
+  backdrop-filter: blur(20px) saturate(140%);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.88) !important;
+  box-shadow:
+    0 12px 30px rgba(15, 23, 42, 0.09),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95) !important;
+}
+
+/* Monochrome obsidian glass dark sections (Skills, Achievements, Footer/Contact) */
+.marquee.bg-black,
+.service-three-area.bg-black,
+.feature-three-area,
+.footer-three-area {
+  background: linear-gradient(165deg, #0d0f13 0%, #151921 52%, #0c0e12 100%) !important;
+}
+
+/* Smoked glass cards on dark sections */
+.service-three-single,
+.feature-three-single,
+.footer-three-top-info {
+  background: rgba(255, 255, 255, 0.06) !important;
+  backdrop-filter: blur(22px) saturate(130%);
+  -webkit-backdrop-filter: blur(22px) saturate(130%);
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  box-shadow:
+    0 16px 40px rgba(0, 0, 0, 0.32),
+    inset 0 1px 0 rgba(255, 255, 255, 0.14) !important;
+  border-radius: 18px;
+}
+
+/* Ensure crisp bright white readability on all Skills cards & Achievement rows */
+.service-three-single .service-three-title a,
+.service-three-single .service-three-number,
+.feature-three-single .feature-three-text {
+  color: rgba(255, 255, 255, 0.94) !important;
+}
+
+.feature-three-single {
+  margin-bottom: 0.9rem;
+  transition: background 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+}
+
+.feature-three-single:hover {
+  background: rgba(255, 255, 255, 0.11) !important;
+  border-color: rgba(255, 255, 255, 0.28) !important;
+  transform: translateY(-2px);
+}
+
+/* Frosted glass form inputs */
+.footer-three-form .form-control {
+  background: rgba(255, 255, 255, 0.06) !important;
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.18) !important;
+}
+
+.footer-three-form .form-control:focus {
+  background: rgba(255, 255, 255, 0.1) !important;
+  border-color: rgba(255, 255, 255, 0.45) !important;
+}
+
+/* Enhanced glass Contact Details Modal */
+.contact-modal-card {
+  background: rgba(16, 18, 24, 0.78) !important;
+  backdrop-filter: blur(26px) saturate(140%);
+  -webkit-backdrop-filter: blur(26px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+}
+
+/* Preserve crisp hover contrast on glass tool cards */
+.tool-badge-item:hover {
+  background: rgba(17, 24, 39, 0.84) !important;
+  border-color: rgba(255, 255, 255, 0.22) !important;
+}
+.tool-badge-item:hover i,
+.tool-badge-item:hover .tool-name,
+.tool-badge-item:hover .tool-cat {
+  color: #ffffff !important;
+}
+
+/* Frosted glass pill badges */
+.exp-meta-badge {
+  background: rgba(255, 255, 255, 0.62) !important;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.88);
+}
+
+/* Subtle glass hover lift on featured project cards */
+.portfolio-three-item {
+  transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+}
+
+.portfolio-three-item:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255, 255, 255, 0.95) !important;
+  box-shadow:
+    0 20px 44px rgba(15, 23, 42, 0.11),
+    inset 0 1px 0 rgba(255, 255, 255, 1) !important;
+}
+
+/* Ensure Achievements list never pops up hover preview images */
+.feature-three-single .hover__reveal-bg {
+  display: none !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+}
+
+/* Fix oversized "WORKS" background text wrapping the last "s" */
+.portfolio-three-shape {
+  width: 100%;
+  left: 0;
+  right: 0;
+  text-align: center;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.portfolio-three-shape-title {
+  font-size: clamp(4.2rem, 16.5vw, 17.5rem) !important;
+  line-height: 0.95 !important;
+  white-space: nowrap !important;
+  letter-spacing: -0.03em;
+  display: inline-block;
+}
+
+/* Contact details modal */
+.contact-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 10, 12, 0.72);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+  z-index: 9999;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+.contact-modal-backdrop.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.contact-modal-card {
+  width: 100%;
+  max-width: 520px;
+  background: #111113;
+  color: #ffffff;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+  padding: 2rem;
+  position: relative;
+  transform: translateY(14px) scale(0.98);
+  transition: transform 0.25s ease;
+}
+
+.contact-modal-backdrop.is-open .contact-modal-card {
+  transform: translateY(0) scale(1);
+}
+
+.contact-modal-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: transparent;
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.contact-modal-close:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+.contact-modal-profile {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.contact-modal-avatar {
+  width: 68px;
+  height: 68px;
+  border-radius: 14px;
+  object-fit: cover;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.contact-modal-list {
+  display: grid;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.contact-modal-item {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.85rem 1rem;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #f3f4f6;
+  text-decoration: none;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.contact-modal-item:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(224, 82, 43, 0.65);
+  color: #ffffff;
+}
+
+.contact-modal-item i {
+  font-size: 1.25rem;
+  color: #e0522b;
+  flex-shrink: 0;
+}
+
+.contact-modal-item .label {
+  display: block;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #9ca3af;
+}
+
+.contact-modal-item .value {
+  display: block;
+  font-size: 0.96rem;
+  font-weight: 600;
+  word-break: break-word;
+}
+
+.contact-modal-actions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.contact-modal-btn-primary {
+  flex: 1 1 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.85rem 1.25rem;
+  border-radius: 10px;
+  background: #e0522b;
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+}
+
+.contact-modal-btn-secondary {
+  flex: 1 1 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.85rem 1.25rem;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.contact-modal-btn-primary:hover {
+  background: #c94622;
+  color: #ffffff;
+}
+
+.contact-modal-btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+}
+
+/* Fix mobile button alignment on Web Development strip */
+.web-projects-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.1rem;
+}
+
+/* Secondary mini web projects strip under featured works */
+.mini-projects-strip {
+  margin-top: 2.5rem;
+  padding: 2rem;
+  border-radius: 16px;
+  background: #f6f6f6;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.mini-projects-strip h3 {
+  font-size: 1.45rem;
+  font-weight: 600;
+  color: #0b0b0b;
+  margin-bottom: 0.5rem;
+}
+
+.mini-projects-strip p {
+  color: #4b5563;
+  margin-bottom: 0;
+  font-size: 1rem;
+  line-height: 1.6;
+}
